@@ -121,6 +121,12 @@ const galleryItems: GalleryItem[] = [
   caption: 'Whither corporate governance in public sector banks?',
 },
   
+{
+  type: 'image',
+  src: '/gallery/BETRA_Appeal.jpg',
+  alt: 'BETRA Appeal for Financial Support',
+  caption: 'BETRA Appeal for Financial Support',
+},
 ]
 
 export default function Gallery() {

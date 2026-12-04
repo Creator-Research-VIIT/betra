@@ -35,6 +35,7 @@ export interface PDFResource {
   | 'Digital Payments'
   | 'Ombudsman'
   | 'Policy Paper'
+  |'Support BETRA'
   uploadedAt: string
   type: 'PDF' | 'DOCX' | 'PPT' | 'PPTX'
   downloads: number
@@ -272,6 +273,18 @@ const pdfFiles: PDFResource[] = [
   type: 'PDF',
   downloads: 0,
 },
+{
+  id: 'betra-financial-support-appeal',
+  title: 'Appeal for Financial Support to BETRA',
+  description:
+    'BETRA\'s appeal of 2 December 2026 for contributions to produce banking education videos for young people and a weekly audiovisual banking news bulletin.',
+  file: '/pdfs/BETRA_Appeal.pdf',
+  size: 'PDF',
+  category: 'Support BETRA',
+  uploadedAt: 'Dec 2026',
+  type: 'PDF',
+  downloads: 0,
+},
 
 ]
 
@@ -285,6 +298,7 @@ const CATEGORIES = [
   'Digital Payments',
   'Ombudsman',
   'Policy Paper',
+  'Support BETRA',
 ] as const 
 type CategoryFilter = (typeof CATEGORIES)[number]
 
@@ -367,6 +381,8 @@ export function DownloadSection() {
           </div>
         </div>
       </div>
+
+      
 
       {/* ─── Search, Filter, Layout Controls ─── */}
       <div className="bg-white p-4 rounded-xl border border-gray-200 shadow-xs flex flex-col lg:flex-row gap-4 items-stretch lg:items-center justify-between">
