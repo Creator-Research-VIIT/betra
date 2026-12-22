@@ -44,6 +44,20 @@ export interface PDFResource {
 // ─── Study Materials Data ──────────────────────────────────────────────────────
 
 const pdfFiles: PDFResource[] = [
+
+  {
+  id: 'idbi-fairfax-deal-aibea',
+  title: 'The IDBI–Fairfax Deal: Why We Demand a Parliamentary Probe',
+  description:
+    'AIBEA compilation of Businessworld reports on the sale of IDBI Bank to Fairfax: the reserve price and valuations, the ₹18,500 crore Go Digit and IIFL plan, LIC director overlaps, property markdowns and the ₹56,358 crore written-off loan pool.',
+  file: '/pdfs/IDBI_Fairfax_Deal_AIBEA.pdf',
+  size: '710 KB',
+  category: 'Policy Paper',
+  uploadedAt: 'Dec 2026',
+  type: 'PDF',
+  downloads: 0,
+},
+
   {
   id: 'complaint-form-english',
   title: 'RBI Ombudsman Complaint Form',
