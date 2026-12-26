@@ -45,6 +45,31 @@ export interface PDFResource {
 
 const pdfFiles: PDFResource[] = [
 
+ {
+  id: 'idbi-privatisation-booklet',
+  title: 'IDBI Privatisation Booklet',
+  description:
+    'BETRA booklet on the privatisation of IDBI Bank.',
+  file: '/pdfs/IDBI_Privatisation_Booklet.pdf',
+  size: '533 KB',
+  category: 'Policy Paper',
+  uploadedAt: 'Dec 2026',
+  type: 'PDF',
+  downloads: 0,
+},
+{
+  id: 'lok-sabha-rajya-sabha-qa-dec-2026',
+  title: 'Lok Sabha and Rajya Sabha Q&A Compilation – December 2026',
+  description:
+    'Compilation of Parliamentary questions and answers from the Ministry of Finance, December 2026 session (129 pages).',
+  file: '/pdfs/LokSabha_RajyaSabha_QA_Dec_2026.pdf',
+  size: '7 MB',
+  category: 'Policy Paper',
+  uploadedAt: 'Dec 2026',
+  type: 'PDF',
+  downloads: 0,
+},
+ 
   {
   id: 'idbi-fairfax-deal-aibea',
   title: 'The IDBI–Fairfax Deal: Why We Demand a Parliamentary Probe',

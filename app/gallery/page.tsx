@@ -14,6 +14,7 @@ type GalleryItem = {
 }
 
 const galleryItems: GalleryItem[] = [
+
   {
     type: 'image',
     src: '/gallery/gallery-1.jpeg',
@@ -126,6 +127,12 @@ const galleryItems: GalleryItem[] = [
   src: '/gallery/BETRA_Appeal.jpg',
   alt: 'BETRA Appeal for Financial Support',
   caption: 'BETRA Appeal for Financial Support',
+},
+{
+  type: 'image',
+  src: '/gallery/BETRA_NPA_Poster.png',
+  alt: 'Bad loans: what the five-year numbers show',
+  caption: 'Bad Loans: What the Five-Year Numbers Show – NPAs, write-offs and recoveries, public vs private sector banks, FY 2021-22 to 2025-26',
 },
 ]
 
