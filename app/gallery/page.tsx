@@ -134,6 +134,12 @@ const galleryItems: GalleryItem[] = [
   alt: 'Bad loans: what the five-year numbers show',
   caption: 'Bad Loans: What the Five-Year Numbers Show – NPAs, write-offs and recoveries, public vs private sector banks, FY 2021-22 to 2025-26',
 },
+{
+  type: 'image',
+  src: '/gallery/BETRA_Corporate_Governance_Poster.jpg',
+  alt: 'Corporate Governance? 80 of 186 public sector bank board seats vacant',
+  caption: 'Corporate Governance? 80 of 186 public sector bank board seats (43%) are vacant across 12 public sector banks, as on 16 December 2026 (Source: Lok Sabha Unstarred Question No. 75, answered 21 December 2026, Annexure I)',
+},
 ]
 
 export default function Gallery() {
