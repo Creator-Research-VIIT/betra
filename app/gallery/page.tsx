@@ -140,6 +140,42 @@ const galleryItems: GalleryItem[] = [
   alt: 'Corporate Governance? 80 of 186 public sector bank board seats vacant',
   caption: 'Corporate Governance? 80 of 186 public sector bank board seats (43%) are vacant across 12 public sector banks, as on 16 December 2026 (Source: Lok Sabha Unstarred Question No. 75, answered 21 December 2026, Annexure I)',
 },
+{
+  type: 'image',
+  src: '/gallery/BETRA_Bank_Cyber_Safety_Poster.jpg',
+  alt: 'How far are Indian banks safe? Reported cyber incidents in India, 2026',
+  caption: 'Digital India, Digital Finance, Digital Banking! How far are Indian banks safe? Reported cyber incidents at Indian banks, July to December 2026',
+},
+{
+  type: 'image',
+  src: '/gallery/BETRA_Insurance_Ownership_Poster.jpg',
+  alt: 'Insurance: who owns what now?',
+  caption: 'Insurance: who owns what now? Changed ownership and law: the foreign cap for private insurers is now 100%',
+},
+{
+  type: 'image',
+  src: '/gallery/BETRA_Foreign_Credit_Poster.jpg',
+  alt: 'Foreign money is making inroads through equity and credit',
+  caption: 'Foreign money is making inroads through equity and credit: foreign credit, what the books actually establish (Source: Fact-check on foreign capital in Indian BFSI, 27 December 2026)',
+},
+{
+  type: 'image',
+  src: '/gallery/BETRA_Foreignisation_Banks_Poster.jpg',
+  alt: 'Foreignisation of Indian banks',
+  caption: 'Foreignisation of Indian banks: who is buying into our banks? Foreign investment caps of 74% in private banks and 20% in public sector banks, with 49% proposed for public sector banks',
+},
+{
+  type: 'image',
+  src: '/gallery/BETRA_Foreign_Finance_NBFCs_Poster.jpg',
+  alt: 'Foreign finance is making inroads in NBFCs, housing finance, microcredit and farm lending',
+  caption: 'Foreign finance is making inroads: NBFCs, housing finance, microcredit and farm lending (Source: Fact-check on foreign capital in Indian BFSI, 27 December 2026)',
+},
+{
+  type: 'image',
+  src: '/gallery/BETRA_Foreign_Capital_Banks_Poster.jpg',
+  alt: 'Foreign capital in Indian banks',
+  caption: 'Foreign capital in Indian banks: bank ownership and strategic equity (Source: Fact-check on foreign capital in Indian BFSI, 27 December 2026)',
+},
 ]
 
 export default function Gallery() {
